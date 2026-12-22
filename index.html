@@ -52,6 +52,15 @@
   .gate.gone { display: none; }
   body.gated { overflow: hidden; }
 
+  /* ---------- freight band (2026-12-22): the reviewer of the texting number sees the business at once ---------- */
+  .freight { position: relative; z-index: 70; background: #f6dfa4; color: #15171b; border-bottom: 2px solid #a9782f; }
+  .freight-in { max-width: 1180px; margin: 0 auto; padding: 9px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px;
+                font: 600 15px/1.35 Georgia, "Times New Roman", serif; }
+  .freight b { font: 700 12px/1 var(--head); letter-spacing: .18em; text-transform: uppercase; }
+  .freight a { color: #15171b; font-weight: 700; }
+  .freight .go { margin-left: auto; white-space: nowrap; }
+  @media (max-width: 820px) { .freight-in { padding: 8px 14px; font-size: 14px; } .freight .go { margin-left: 0; } }
+
   /* ---------- top bar ---------- */
   .bar { position: sticky; top: 0; z-index: 20; background: rgba(9,11,15,.9); backdrop-filter: blur(6px);
          border-bottom: 1px solid var(--gold-dim); box-shadow: 0 4px 18px rgba(0,0,0,.6); }
@@ -244,6 +253,7 @@
 </style>
 </head>
 <body class="gated">
+<div class="freight"><div class="freight-in"><b>For freight offices</b><span>Our load-dispatch software: <a href="https://whereempty.com/">WhereEmpty</a> for drivers, MDB for the office.</span><a class="go" href="sms/">Load text messages →</a></div></div>
 <div class="gate" id="gate" aria-hidden="true"><div class="leaf l"></div><div class="leaf r"></div><div class="hint">The gates of Castle Doom · tap to enter</div></div>
 
 <div class="bar">
